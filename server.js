@@ -25,6 +25,11 @@ app.use("/api/gallery", require("./routes/gallery.routes"));
 app.use("/api/news", require("./routes/news.routes"));
 
 
+app.get("/", (req, res) => {
+  res.send("Server is running");
+});
+
+
 
 // Health check route
 app.get("/api/health", (req, res) => {
